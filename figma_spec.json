@@ -1,0 +1,51 @@
+{
+  "name": "Indu Portfolio - Design Tokens & Components",
+  "frames": {
+    "desktop": {
+      "width": 1440,
+      "grid": "12-col"
+    },
+    "tablet": {
+      "width": 1024,
+      "grid": "8-col"
+    },
+    "mobile": {
+      "width": 375,
+      "grid": "4-col"
+    }
+  },
+  "tokens": {
+    "colors": {
+      "primary": "#0f172a",
+      "accent": "#06b6d4",
+      "surface": "#f8fafc",
+      "muted": "#64748b",
+      "darkPrimary": "#e6eef6",
+      "darkAccent": "#7dd3fc"
+    },
+    "typeScale": {
+      "h1": 56,
+      "h2": 40,
+      "h3": 28,
+      "body": 16,
+      "small": 14
+    },
+    "spacing": [
+      4,
+      8,
+      16,
+      24,
+      32,
+      48,
+      64
+    ]
+  },
+  "components": [
+    "button",
+    "card",
+    "nav",
+    "form",
+    "project-tile",
+    "hero-device"
+  ]
+}
